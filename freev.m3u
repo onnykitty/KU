@@ -1,70 +1,106 @@
 #EXTM3U x-tvg-url="https://i.mjh.nz/PlutoTV/all.xml.gz"
-http://85.237.89.70:9590/uk-s/4-Seven-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/Alibi-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/BBC-ALBA-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/BBC-News/index.m3u8
-http://85.237.89.70:9590/uk-s/BBC-One-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/BBC-Three-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8
-http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
-http://85.237.89.70:9590/uk-s/CNN/index.m3u8
-http://85.237.89.70:9590/uk-s/CNN/mono.m3u8
-http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
-http://85.237.89.70:9590/uk-s/Cbeebies/index.m3u8
-http://85.237.89.70:9590/uk-s/Challenge-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8
-http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
-http://85.237.89.70:9590/uk-s/Comedy-Central-Extra-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
-http://85.237.89.70:9590/uk-s/Discovery-Science/index.m3u8
-http://85.237.89.70:9590/uk-s/Discovery-Turbo/index.m3u8
-http://85.237.89.70:9590/uk-s/Disney-Channel/index.m3u8
-http://85.237.89.70:9590/uk-s/Disney-Junior-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/Disney-Junior/index.m3u8
-http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8
-http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
-http://85.237.89.70:9590/uk-s/E4/index.m3u8
-http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/Film-4-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/Food-Network/index.m3u8
-http://85.237.89.70:9590/uk-s/Gold/index.m3u8
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="ITV 1" tvg-logo="" group-title="UK",ITV 1
 http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ITV 2" tvg-logo="" group-title="UK",ITV 2
 http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ITV 3" tvg-logo="" group-title="UK",ITV 3
 http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ITV 4" tvg-logo="" group-title="UK",ITV 4
 http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ITV Be" tvg-logo="" group-title="UK",ITV Be
 http://85.237.89.70:9590/uk-s/ITV-Be/index.m3u8
-http://85.237.89.70:9590/uk-s/MTV-Classic/index.m3u8
-http://85.237.89.70:9590/uk-s/MTV-Club/index.m3u8
-http://85.237.89.70:9590/uk-s/MTV-Hits/index.m3u8
-http://85.237.89.70:9590/uk-s/MTV-Live-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/More-4-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/Nat-Geo-Wild-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/National-Geographic-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/National-geographic-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8
-http://85.237.89.70:9590/uk-s/Nicktoons/index.m3u8
-http://85.237.89.70:9590/uk-s/POP/index.m3u8
-http://85.237.89.70:9590/uk-s/Quest-Red-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/S4C/index.m3u8
-http://85.237.89.70:9590/uk-s/SKy-Witness-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/SYFY/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BBC ALBA HD" tvg-logo="" group-title="UK",BBC ALBA HD
+http://85.237.89.70:9590/uk-s/BBC-ALBA-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BBC One HD" tvg-logo="" group-title="UK",BBC One HD
+http://85.237.89.70:9590/uk-s/BBC-One-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BBC Four HD" tvg-logo="" group-title="UK",BBC Four HD
+http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BBC Two HD" tvg-logo="" group-title="UK",BBC Two HD
+http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Alibi HD" tvg-logo="" group-title="UK",Alibi HD
+http://85.237.89.70:9590/uk-s/Alibi-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Dave HD" tvg-logo="" group-title="UK",Dave HD
+http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Food Network" tvg-logo="" group-title="UK",Food Network
+http://85.237.89.70:9590/uk-s/Food-Network/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Comedy Central Extra HD" tvg-logo="" group-title="UK",Comedy Central Extra HD
+http://85.237.89.70:9590/uk-s/Comedy-Central-Extra-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Comedy Central HD" tvg-logo="" group-title="UK",Comedy Central HD
+http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Gold" tvg-logo="" group-title="UK",Gold
+http://85.237.89.70:9590/uk-s/Gold/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sky Atlantic HD" tvg-logo="" group-title="UK",Sky Atlantic HD
 http://85.237.89.70:9590/uk-s/Sky-Atlantic-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/Sky-Cinema-Action/index.m3u8
-http://85.237.89.70:9590/uk-s/Sky-Cinema-Comedy-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/Sky-Cinema-Thriller-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/Sky-History-2-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/Sky-History-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sky Max HD" tvg-logo="" group-title="UK",Sky Max HD
 http://85.237.89.70:9590/uk-s/Sky-Max-HD/index.m3u8
-http://85.237.89.70:9590/uk-s/Sky-Nature-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sky Witness HD" tvg-logo="" group-title="UK",Sky Witness HD
+http://85.237.89.70:9590/uk-s/SKy-Witness-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sky Showcase HD" tvg-logo="" group-title="UK",Sky Showcase HD
 http://85.237.89.70:9590/uk-s/Sky-Showcase-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sony Movies" tvg-logo="" group-title="UK",Sony Movies
 http://85.237.89.70:9590/uk-s/Sony-Movies/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AMC HD" tvg-logo="" group-title="UK",AMC HD
+http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SYFY" tvg-logo="" group-title="UK",SYFY
+http://85.237.89.70:9590/uk-s/SYFY/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="POP" tvg-logo="" group-title="UK",POP
+http://85.237.89.70:9590/uk-s/POP/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Quest Red HD" tvg-logo="" group-title="UK",Quest Red HD
+http://85.237.89.70:9590/uk-s/Quest-Red-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Channel 4" tvg-logo="" group-title="UK",Channel 4
+http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Channel 5" tvg-logo="" group-title="UK",Channel 5
+http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="More 4 HD" tvg-logo="" group-title="UK",More 4 HD
+http://85.237.89.70:9590/uk-s/More-4-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Film 4 HD" tvg-logo="" group-title="UK",Film 4 HD
+http://85.237.89.70:9590/uk-s/Film-4-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="E4" tvg-logo="" group-title="UK",E4
+http://85.237.89.70:9590/uk-s/E4/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TLC" tvg-logo="" group-title="UK",TLC
 http://85.237.89.70:9590/uk-s/TLC/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DMAX" tvg-logo="" group-title="UK",DMAX
+http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Discovery Channel" tvg-logo="" group-title="UK",Discovery Channel
+http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Discovery Science" tvg-logo="" group-title="UK",Discovery Science
+http://85.237.89.70:9590/uk-s/Discovery-Science/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sky History HD" tvg-logo="" group-title="UK",Sky History HD
+http://85.237.89.70:9590/uk-s/Sky-History-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Discovery Turbo" tvg-logo="" group-title="UK",Discovery Turbo
+http://85.237.89.70:9590/uk-s/Discovery-Turbo/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Animal Planet HD" tvg-logo="" group-title="UK",Animal Planet HD
+http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="National Geographic HD" tvg-logo="" group-title="UK",National Geographic HD
+http://85.237.89.70:9590/uk-s/National-Geographic-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MTV Live HD" tvg-logo="" group-title="UK",MTV Live HD
+http://85.237.89.70:9590/uk-s/MTV-Live-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MTV Club" tvg-logo="" group-title="UK",MTV Club
+http://85.237.89.70:9590/uk-s/MTV-Club/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MTV Classic" tvg-logo="" group-title="UK",MTV Classic
+http://85.237.89.70:9590/uk-s/MTV-Classic/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VH1" tvg-logo="" group-title="UK",VH1
 http://85.237.89.70:9590/uk-s/VH1/index.m3u8
-http://85.237.89.70:9590/uk/E4-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="S4C" tvg-logo="" group-title="UK",S4C
+http://85.237.89.70:9590/uk-s/S4C/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Disney XD" tvg-logo="" group-title="UK",Disney XD
+http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Disney Junior" tvg-logo="" group-title="UK",Disney Junior
+http://85.237.89.70:9590/uk-s/Disney-Junior/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Boomerang" tvg-logo="" group-title="UK",Boomerang
+http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Disney Channel" tvg-logo="" group-title="UK",Disney Channel
+http://85.237.89.70:9590/uk-s/Disney-Channel/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sky Kids HD" tvg-logo="" group-title="UK",Sky Kids HD
+http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Nickelodeon" tvg-logo="" group-title="UK",Nickelodeon
+http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Nicktoons" tvg-logo="" group-title="UK",Nicktoons
+http://85.237.89.70:9590/uk-s/Nicktoons/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Cartoon Network" tvg-logo="" group-title="UK",Cartoon Network
+http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BBC News" tvg-logo="" group-title="UK",BBC News
+http://85.237.89.70:9590/uk-s/BBC-News/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CNN" tvg-logo="" group-title="UK",CNN
+http://85.237.89.70:9590/uk-s/CNN/mono.m3u8
